@@ -1,0 +1,38 @@
+# index.html-2
+<!DOCTYPE html>
+  <html lang="en">
+    <head>
+        <meta charset="=UTF-8">
+        <title>Simple Website</title>
+        <link rel="stylesheet"href="style.css">
+        </head>
+        <body>
+  <!-- HEADER -->
+         <header>
+            <h1>My Simple Website</h1>
+            <nav>
+                <u1>
+                    <li><a href="#" onclick="shoeHome()">Home</a></li>
+                    <li><a href="#" onclick="showAbout()">About</a></li>
+                    <li><a href="#" onclick="showServices()">Services</a></li>
+                    <li><a href="#" onclick="showContact()">Contact</a></li>
+                </u1>
+            </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+     <main>
+        <section id="content">
+            <h2>Welcome!</h2>
+            <p>This is the Home section. Click the menu to explore.</p>
+        </section>
+     </main>
+
+     <!-- FOOTER -->
+      <footer>
+        <p>@ 2025 My Simple Website</p>
+      </footer>
+
+      <script src="script.js"></script>
+    </body>
+</html>
